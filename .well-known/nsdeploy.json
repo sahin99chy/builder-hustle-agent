@@ -1,0 +1,18 @@
+{
+  "exports": [
+    {
+      "aliases": [
+        "builder_hustle",
+        "builder_hustle_assistant"
+      ],
+      "front_man": "builder_hustle_assistant",
+      "network": "builder_hustle",
+      "url": "builder_hustle"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  },
+  "protocol": "nsdeploy-link/v1"
+}
