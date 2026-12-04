@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Builder Hustle — Ask the assistant</title>
+<meta name="description" content="Builder Hustle is a newsletter about building websites, AI tools, and side hustles. Ask the assistant, browse the eight websites, or leave a lead.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="script.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="eyebrow">Builder Hustle</p>
+    <h1>Build websites, AI tools and side hustles.</h1>
+    <p class="lede">Start small. One page, one tool, one article. Ship it, then improve it. This page is Builder Hustle's open agentic website: the assistant below runs in your browser and answers from Builder Hustle's real content.</p>
+    <nav class="page-nav" aria-label="Page">
+      <a href="#about">About</a>
+      <a href="#websites">The eight websites</a>
+      <a href="#search">Search the content</a>
+      <a href="#lead">Leave a lead</a>
+      <a href="#assistant">Ask the assistant</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="about" aria-labelledby="about-heading">
+    <h2 id="about-heading">About Builder Hustle</h2>
+    <p>Builder Hustle is a newsletter about building things on the internet: websites, AI tools, and side hustles. It is published on Substack and has more than 9,000 subscribers.</p>
+    <p>The approach: build assets that keep earning, not just hours that get sold once. Use free tiers first. Only pay for something after it has already earned. Content first: a site earns when it answers a real question better than the next result.</p>
+    <p>Builder Hustle is run by Sahin, a builder and creator. He runs the newsletter and eight websites, and posts gaming clips as clipverseog.</p>
+  </section>
+
+  <section id="websites" aria-labelledby="websites-heading">
+    <h2 id="websites-heading">The eight websites</h2>
+    <p>Pick one to see what it covers. The assistant can do this for you too: ask it which site covers a topic.</p>
+    <div id="website-list" class="site-cards"></div>
+    <div id="website-detail" class="site-detail" aria-live="polite">
+      <p class="muted">No website selected yet. Pick a card above, or ask the assistant.</p>
+    </div>
+  </section>
+
+  <section id="search" aria-labelledby="search-heading">
+    <h2 id="search-heading">Search the content</h2>
+    <p>Search Builder Hustle's own writing: the newsletter's approach, the FAQ, and the side hustles that cost nothing to start.</p>
+    <form id="search-form">
+      <label for="search-input">Search Builder Hustle</label>
+      <input id="search-input" name="query" type="search" maxlength="120" placeholder="How do I start a website with no money?" required>
+      <button type="submit">Search</button>
+    </form>
+    <p id="search-message" role="status"></p>
+    <div id="search-results" aria-live="polite"></div>
+  </section>
+
+  <section id="lead" aria-labelledby="lead-heading">
+    <h2 id="lead-heading">Leave a lead</h2>
+    <p>Tell Builder Hustle what you are working on. Your details are saved in this browser only: this is a static demo site with no server, so nothing is sent anywhere.</p>
+    <form id="lead-form">
+      <label for="lead-name">Your name</label>
+      <input id="lead-name" name="name" type="text" maxlength="80" autocomplete="name" required>
+      <label for="lead-email">Email</label>
+      <input id="lead-email" name="email" type="email" maxlength="120" autocomplete="email" required>
+      <label for="lead-interest">What are you interested in?</label>
+      <select id="lead-interest" name="interest" required>
+        <option value="">Choose one</option>
+        <option>Building a website</option>
+        <option>AI tools</option>
+        <option>Side hustles</option>
+        <option>The newsletter</option>
+      </select>
+      <button type="submit">Save my lead</button>
+    </form>
+    <p id="lead-message" role="status"></p>
+    <p id="lead-count" class="fine-print">No leads saved in this browser yet.</p>
+    <div id="lead-receipt" aria-live="polite"></div>
+  </section>
+
+  <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Ask Builder Hustle</h2>
+    <p>The assistant answers from Builder Hustle's content, points you to the right one of the eight websites, and can take your details as a lead.</p>
+    <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below. You confirm anything that cannot be undone before it happens.</p>
+    <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div class="assistant-panels">
+        <div data-ns-slot="chat"></div>
+        <div data-ns-slot="agents"></div>
+      </div>
+      <div data-ns-slot="settings"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Builder Hustle — <a href="https://builderhustle.com">builderhustle.com</a> · Newsletter on Substack (search “Builder Hustle”).</p>
+    <p class="fine-print">An open agentic website, built for the Cognizant Open Agentic Web Challenge. The agent network is public: see agent-manifest.json. Other agent sites can call this network; the assistant runs in your browser on a key you choose.</p>
+  </div>
+</footer>
+</body>
+</html>
